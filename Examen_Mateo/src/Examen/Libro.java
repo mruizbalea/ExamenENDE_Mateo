@@ -6,4 +6,6 @@ public class Libro {
 	private String autor;
 	private String isbn;
 	private boolean prestado;
+	
+	private int aa;
 }
